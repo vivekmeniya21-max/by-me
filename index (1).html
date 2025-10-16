@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!-- Page 1: Name Input -->
+<div id="page1" class="page active">
+  <h2>Hey! Write your name to start your secret adventure ✨💌</h2>
+  <input type="text" id="nameInput" placeholder="Your name here 😇" />
+  <button id="startBtn" class="btn">Start 🎁</button>
+  <p class="tiny">Tip: Use her real name so it feels personal later 💖</p>
+</div>
+
+<!-- Page 2: Gift Box -->
+<div id="page2" class="page">
+  <div id="gift" class="gift">🎁</div>
+  <h2>Click the gift to reveal your secret... 🤫💖</h2>
+  <p class="emoji-row">🌟 ✨ 💌</p>
+</div>
+
+<!-- Page 3: Coded Message -->
+<div id="page3" class="page">
+  <p class="emoji">0101 → Some feelings can’t be said directly 😏💌</p>
+  <p class="emoji">0110 → They’re hidden in code 🕵️‍♀️✨</p>
+  <p class="personal">Hey <span class="nameHere"></span> — curious?<span class="spark"> 😇</span></p>
+  <button id="decodeBtn" class="btn">Try to decode 🔍</button>
+</div>
+
+<!-- Page 4: Interactive Game -->
+<div id="page4" class="page">
+  <p class="emoji">Complete the line for <strong><span class="nameHere"></span></strong>:</p>
+  <p class="lead">“You are the ______ in my random day 😇💖”</p>
+  <input type="text" id="guessInput" placeholder="Type here... 😎" />
+  <button id="submitGuessBtn" class="btn">Submit ✅</button>
+  <p class="hint">(Any answer works — it's about the thought 😏)</p>
+</div>
+
+<!-- Page 5: Emotional Story -->
+<div id="page5" class="page">
+  <p class="story">Once, a boy tried to say something through code… 😌💫</p>
+  <p class="story">Not because he couldn't speak — but some feelings sound better when written ✨💖</p>
+  <p class="personal">If you're reading this, <strong><span class="nameHere"></span></strong>, maybe you were always meant to find it… 🌙💌</p>
+  <button id="continueBtn" class="btn">Continue ➤</button>
+</div>
+
+<!-- Page 6: Final Reveal -->
+<div id="page6" class="page final">
+  <p class="final-line">Some people don’t need occasions to be remembered 🌸✨</p>
+  <p class="final-line">They just have a way of staying in your thoughts — quietly, constantly 😇💖</p>
+  <p class="signature">— By Vivek 💌</p>
+  <button id="finalBtn" class="btn">💫 Smile for me 😏</button>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

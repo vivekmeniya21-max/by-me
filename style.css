@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue&display=swap');
+
+* { box-sizing: border-box; }
+body {
+  font-family: 'Comic Neue', cursive;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg,#ffe6f0,#cce0ff);
+  color: #222;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Page layout */
+.page {
+  display: none;
+  width: 100%;
+  max-width: 760px;
+  min-height: 70vh;
+  padding: 40px 30px;
+  margin: 20px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.6);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  text-align: center;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.page.active { display: flex; animation: fadeIn .5s ease; }
+
+.btn {
+  background: linear-gradient(180deg,#ff99cc,#ff66aa);
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 14px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 14px;
+  box-shadow: 0 6px 18px rgba(255,102,170,0.25);
+}
+.btn:hover { transform: translateY(-3px); transition: .16s; }
+
+input[type="text"] {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 2px solid rgba(255,153,204,0.6);
+  width: 280px;
+  font-size: 1rem;
+  text-align: center;
+  outline: none;
+}
+
+/* Gift */
+.gift { font-size: 84px; animation: bounce 1s infinite alternate; cursor: pointer; user-select: none; }
+@keyframes bounce { 0% { transform: translateY(0); } 100% { transform: translateY(-16px); } }
+
+/* Text styles */
+.emoji { font-size: 1.05rem; margin: 6px 0; }
+.story { font-size: 1.05rem; margin: 6px 0; color: #333; }
+.lead { font-size: 1.1rem; margin: 10px 0; }
+.personal { margin-top: 12px; color: #3a2a6d; font-weight: 600; }
+.hint, .tiny { color: #666; font-size: .9rem; margin-top: 8px; }
+
+/* Final page style */
+.final {
+  background: linear-gradient(135deg,#1a1a2e,#162447);
+  color: #fff;
+}
+.final-line { font-size: 1.1rem; margin: 8px 0; }
+.signature { margin-top: 18px; font-weight: 700; }
+
+/* small helpers */
+.emoji-row { margin-top: 8px; font-size: 1.2rem; }
+.nameHere { color: #ff99cc; }
+.spark { display: inline-block; transform: translateY(0); animation: twinkle 1.2s infinite; }
+@keyframes twinkle { 0% { transform: translateY(0); } 50% { transform: translateY(-4px); } 100% { transform: translateY(0); } }
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Responsive */
+@media (max-width: 520px) {
+  input[type="text"] { width: 84%; }
+  .gift { font-size: 62px; }
+  .page { padding: 30px 18px; }
+}
